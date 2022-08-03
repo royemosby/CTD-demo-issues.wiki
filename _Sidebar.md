@@ -1,0 +1,3 @@
+## [Submit an error report](https://github.com/royemosby/CTD-demo-issues/issues/new?assignees=&labels=&template=course-instruction-error.md&title=Issue+with+lesson+%3C%3Clesson+number%3E%3E)
+
+## [Submit an improvement or request clarification in materials](https://github.com/royemosby/CTD-demo-issues/issues/new?assignees=&labels=&template=course-instruction-clarification.md&title=Lesson+needs+clarification+%3C%3Clesson+number%3E%3E)
